@@ -160,25 +160,11 @@
                   "url": "/assets/westbourne/logos/utils-logo-square.png"
                 },
                 {
-                  "name": "westbourne-logo-circle.png",
-                  "type": "file",
-                  "path": "assets/westbourne/logos/westbourne-logo-circle.png",
-                  "size": 143458,
-                  "url": "/assets/westbourne/logos/westbourne-logo-circle.png"
-                },
-                {
                   "name": "westbourne-logo-square.png",
                   "type": "file",
                   "path": "assets/westbourne/logos/westbourne-logo-square.png",
-                  "size": 837771,
+                  "size": 1174146,
                   "url": "/assets/westbourne/logos/westbourne-logo-square.png"
-                },
-                {
-                  "name": "westbourne-logo-transparent.png",
-                  "type": "file",
-                  "path": "assets/westbourne/logos/westbourne-logo-transparent.png",
-                  "size": 78020,
-                  "url": "/assets/westbourne/logos/westbourne-logo-transparent.png"
                 }
               ]
             }
