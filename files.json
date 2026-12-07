@@ -160,10 +160,17 @@
                   "url": "/assets/westbourne/logos/utils-logo-square.png"
                 },
                 {
+                  "name": "westbourne-logo-full.png",
+                  "type": "file",
+                  "path": "assets/westbourne/logos/westbourne-logo-full.png",
+                  "size": 1174146,
+                  "url": "/assets/westbourne/logos/westbourne-logo-full.png"
+                },
+                {
                   "name": "westbourne-logo-square.png",
                   "type": "file",
                   "path": "assets/westbourne/logos/westbourne-logo-square.png",
-                  "size": 1174146,
+                  "size": 1139273,
                   "url": "/assets/westbourne/logos/westbourne-logo-square.png"
                 }
               ]
