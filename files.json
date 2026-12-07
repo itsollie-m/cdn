@@ -65,16 +65,56 @@
           "path": "assets/greenfield",
           "children": [
             {
-              "name": "road-signs",
+              "name": "fonts",
               "type": "directory",
-              "path": "assets/greenfield/road-signs",
+              "path": "assets/greenfield/fonts",
+              "children": []
+            },
+            {
+              "name": "icons",
+              "type": "directory",
+              "path": "assets/greenfield/icons",
+              "children": []
+            },
+            {
+              "name": "images",
+              "type": "directory",
+              "path": "assets/greenfield/images",
               "children": [
                 {
-                  "name": "m5_dawson_baronsbar.png",
+                  "name": "sign-0001.png",
                   "type": "file",
-                  "path": "assets/greenfield/road-signs/m5_dawson_baronsbar.png",
+                  "path": "assets/greenfield/images/sign-0001.png",
                   "size": 195548,
-                  "url": "/assets/greenfield/road-signs/m5_dawson_baronsbar.png"
+                  "url": "/assets/greenfield/images/sign-0001.png"
+                },
+                {
+                  "name": "sign-0002.png",
+                  "type": "file",
+                  "path": "assets/greenfield/images/sign-0002.png",
+                  "size": 158977,
+                  "url": "/assets/greenfield/images/sign-0002.png"
+                },
+                {
+                  "name": "sign-0003.png",
+                  "type": "file",
+                  "path": "assets/greenfield/images/sign-0003.png",
+                  "size": 176097,
+                  "url": "/assets/greenfield/images/sign-0003.png"
+                }
+              ]
+            },
+            {
+              "name": "logos",
+              "type": "directory",
+              "path": "assets/greenfield/logos",
+              "children": [
+                {
+                  "name": "transit-square.png",
+                  "type": "file",
+                  "path": "assets/greenfield/logos/transit-square.png",
+                  "size": 1003149,
+                  "url": "/assets/greenfield/logos/transit-square.png"
                 }
               ]
             }
