@@ -60,6 +60,27 @@
           ]
         },
         {
+          "name": "greenfield",
+          "type": "directory",
+          "path": "assets/greenfield",
+          "children": [
+            {
+              "name": "road-signs",
+              "type": "directory",
+              "path": "assets/greenfield/road-signs",
+              "children": [
+                {
+                  "name": "m5_dawson_baronsbar.png",
+                  "type": "file",
+                  "path": "assets/greenfield/road-signs/m5_dawson_baronsbar.png",
+                  "size": 195548,
+                  "url": "/assets/greenfield/road-signs/m5_dawson_baronsbar.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "icons",
           "type": "directory",
           "path": "assets/icons",
